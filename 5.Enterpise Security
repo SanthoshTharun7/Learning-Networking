@@ -1,0 +1,24 @@
+Week 1: Secure Enterprise Network Architecture
+
+Enterprise Network Architecture:
+-Routing infrastrucutre considerations
+-Port Security
+-Attack surface 
+-Architecture considerations
+
+Network Security Appliances:
+-Device placements
+-Device Attributes
+-Layer 3 and 7
+-Firewalls
+-NGFW's and Unified threat management
+-Proxy Servers
+-IDS
+
+Remote Secure Communications:
+-TLS 
+-IPsec
+-Internet Key Exchange
+-SSH
+-Remote Desktop
+-In-Band, Out-band, Jump Servers
